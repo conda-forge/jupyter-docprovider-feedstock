@@ -4,7 +4,7 @@ schema_version: 1
 context:
   version: "3.0.4"
   jupyterlab_min: "4.6.0"
-  jupyterlab_max: "4.7.0"
+  jupyterlab_max: "4.8.0"
   python_check_max: "3.14"
   grep: ${{ 'grep -iE' if unix else 'findstr /c' }}
 
@@ -17,7 +17,7 @@ source:
   sha256: c8ee3d35bb9a5803856413e447b1b9bd80ce17b27ac6d2da623e1ca4447f2c8c
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script:
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check
